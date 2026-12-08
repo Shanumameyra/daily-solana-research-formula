@@ -1,8 +1,8 @@
 # Daily Solana Research Formula
 
-[![make.fun](https://img.shields.io/badge/make.fun-LIVE-brightgreen)](https://make.fun/competitions/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![bounty](https://img.shields.io/badge/bounty-%242-ff69b4)](https://make.fun/competitions/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![entry](https://img.shields.io/badge/entry-574_chars-blue)](https://make.fun/competitions/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![make.fun · u-cukimbekk-the-daily-solana-research-formula-6210d10f](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Shanumameyra/daily-solana-research-formula/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Shanumameyra/daily-solana-research-formula/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
 A practical AI workflow formula for automating daily Solana market research
 and alerting — written as ordered steps with named sources, real thresholds,
